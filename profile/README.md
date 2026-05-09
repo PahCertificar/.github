@@ -1,10 +1,22 @@
-# PahCertificar
+<p align="center">
+  <a href="https://pahcertificar.com">
+    <img src="./assets/pahcertificar-icon.png" alt="PahCertificar" width="112" height="112">
+  </a>
+</p>
 
-**Certificados digitales colombianos, emitidos con respaldo de Andes SCD.**
+<h1 align="center">PahCertificar</h1>
+
+<p align="center">
+  <strong>Certificados digitales colombianos, emitidos con respaldo de Andes SCD.</strong>
+</p>
+
+<p align="center">
+  <a href="https://app.pahcertificar.com">Solicitar certificado</a> ·
+  <a href="https://pahcertificar.com/productos">Ver tipos de certificado</a> ·
+  <a href="https://wa.me/573024638964?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20los%20certificados%20digitales%20de%20PahCertificar.">Hablar por WhatsApp</a>
+</p>
 
 PahCertificar S.A. simplifica la solicitud, verificación, emisión, gestión y renovación de certificados digitales en Colombia. Operamos como entidad de registro aliada de [Andes SCD](https://www.andesscd.com.co), Entidad de Certificación Digital Abierta acreditada por ONAC y autorizada por MinTIC.
-
-[Solicitar certificado](https://app.pahcertificar.com) · [Ver tipos de certificado](https://pahcertificar.com/productos) · [Hablar por WhatsApp](https://wa.me/573024638964?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20los%20certificados%20digitales%20de%20PahCertificar.)
 
 ## Certificados Digitales En Colombia
 
@@ -54,4 +66,3 @@ También acompañamos procesos de emisión y renovación masiva para organizacio
 Este perfil público existe para identificar oficialmente a PahCertificar en GitHub y enlazar la información pública del servicio. Los repositorios de operación, emisión y gestión de certificados son privados.
 
 Para información comercial, requisitos documentales, renovación de certificados o soporte, usa el sitio web o WhatsApp.
-
